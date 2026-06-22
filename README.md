@@ -34,10 +34,12 @@ Your content here.
 
 ## Deploy to Vercel
 
-1. Push this repo to GitHub
-2. Go to [vercel.com](https://vercel.com) and import the repository
-3. Vercel auto-detects Astro — click Deploy
-4. Update `site` in `astro.config.mjs` with your production URL
+The code is on GitHub: https://github.com/azhad-backslash/husam-blog
+
+1. Go to [vercel.com/new](https://vercel.com/new) and sign in with GitHub
+2. Import the `husam-blog` repository
+3. Vercel auto-detects Astro — click **Deploy** (no extra settings needed)
+4. After deploy, update `site` in `astro.config.mjs` with your Vercel URL (e.g. `https://husam-blog.vercel.app`)
 
 ## Dark mode
 
